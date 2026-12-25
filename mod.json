@@ -1,0 +1,12 @@
+{
+    "geode": "6.0.0",
+    "gd": { "android": "2.2091", "win": "2.2091" },
+    "id": "pan.narrador",
+    "name": "Pan el Narrador",
+    "version": "v1.0.0",
+    "developer": "Pan",
+    "description": "Un pan que te humilla cada que mueres.",
+    "settings": {
+        "tumbas": { "name": "Dejar tumbas donde mueres", "type": "bool", "default": true }
+    }
+}
